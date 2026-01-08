@@ -2,7 +2,7 @@ import React, { useContext } from 'react';
 import { FaMoon, FaSun } from 'react-icons/fa';
 import { ThemeContext } from '../../app/providers/ThemeProvider';
 import { useAuth } from '../../app/providers/AuthProvider';
-import './TopBar.css';
+import './Topbar.css';
 
 export const TopBar: React.FC = () => {
   const { theme, toggleTheme } = useContext(ThemeContext);
