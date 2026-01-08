@@ -148,7 +148,7 @@ export const BloqueoEspacioAdmin: React.FC = () => {
             }
 
             const mutationName = isEditing ? 'updateBloqueoEspacio' : 'createBloqueoEspacio';
-            const response = result.data?.[mutationName];
+            const response = (result.data as any)?.[mutationName];
 
             if (response?.success) {
                 handleCloseModal();
@@ -185,7 +185,7 @@ export const BloqueoEspacioAdmin: React.FC = () => {
         if (result.isConfirmed) {
             try {
                 const deleteResult = await deleteBloqueo({ variables: { id } });
-                const response = deleteResult.data?.deleteBloqueoEspacio;
+                const response = (deleteResult.data as any)?.deleteBloqueoEspacio;
 
                 if (response?.success) {
                     Swal.fire({

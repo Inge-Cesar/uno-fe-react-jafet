@@ -162,7 +162,7 @@ const ReservaAdmin: React.FC = () => {
 
   useEffect(() => {
     expireReservas()
-      .then((response) => {
+      .then((response: any) => {
         if (response.data?.expireReservas?.count > 0) {
           console.log(`Mantenimiento: Se vencieron ${response.data.expireReservas.count} reservas pendientes.`);
           refetch();

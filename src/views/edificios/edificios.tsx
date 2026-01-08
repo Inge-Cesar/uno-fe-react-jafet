@@ -229,7 +229,7 @@ export const EdificiosPage: React.FC = () => {
 
       // Verificar la respuesta del backend
       const mutationName = isEditing ? 'updateEdificio' : 'createEdificio';
-      const response = result.data?.[mutationName];
+      const response = (result.data as any)?.[mutationName];
 
       if (response?.success) {
         handleCloseModal();
@@ -267,7 +267,7 @@ export const EdificiosPage: React.FC = () => {
     if (result.isConfirmed) {
       try {
         const deleteResult = await deleteEdificio({ variables: { id } });
-        const response = deleteResult.data?.deleteEdificio;
+        const response = (deleteResult.data as any)?.deleteEdificio;
 
         if (response?.success) {
           Swal.fire({
