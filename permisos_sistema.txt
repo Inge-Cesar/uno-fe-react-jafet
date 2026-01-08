@@ -1,0 +1,274 @@
+==========================================
+PERMISOS DEL SISTEMA - GESTIÓN DE ESPACIOS
+==========================================
+
+Este archivo contiene todos los permisos que deben ser registrados en el sistema.
+Cada permiso tiene un código único y una descripción clara de su propósito.
+
+FORMATO:
+- Código: Identificador único del permiso (en minúsculas, separado por guiones bajos)
+- Nombre: Nombre descriptivo del permiso
+- Descripción: Explicación detallada de qué permite hacer este permiso
+
+==========================================
+1. DASHBOARD
+==========================================
+
+Código: ver_dashboard
+Nombre: Ver Dashboard
+Descripción: Permite acceder y visualizar el panel principal del sistema con estadísticas y resumen de información.
+
+==========================================
+2. ROLES
+==========================================
+
+Código: ver_roles
+Nombre: Ver Roles
+Descripción: Permite visualizar la lista de roles del sistema.
+
+Código: crear_rol
+Nombre: Crear Rol
+Descripción: Permite crear nuevos roles en el sistema.
+
+Código: editar_rol
+Nombre: Editar Rol
+Descripción: Permite modificar la información de roles existentes.
+
+Código: eliminar_rol
+Nombre: Eliminar Rol
+Descripción: Permite eliminar roles del sistema.
+
+Código: asignar_permisos_rol
+Nombre: Asignar Permisos a Rol
+Descripción: Permite asignar o revocar permisos a un rol específico.
+
+==========================================
+3. PERMISOS
+==========================================
+
+Código: ver_permisos
+Nombre: Ver Permisos
+Descripción: Permite visualizar la lista de permisos disponibles en el sistema.
+
+Código: crear_permiso
+Nombre: Crear Permiso
+Descripción: Permite crear nuevos permisos en el sistema.
+
+Código: editar_permiso
+Nombre: Editar Permiso
+Descripción: Permite modificar la información de permisos existentes.
+
+Código: eliminar_permiso
+Nombre: Eliminar Permiso
+Descripción: Permite eliminar permisos del sistema.
+
+==========================================
+4. USUARIOS
+==========================================
+
+Código: ver_usuarios
+Nombre: Ver Usuarios
+Descripción: Permite visualizar la lista de usuarios del sistema.
+
+Código: crear_usuario
+Nombre: Crear Usuario
+Descripción: Permite registrar nuevos usuarios en el sistema.
+
+Código: editar_usuario
+Nombre: Editar Usuario
+Descripción: Permite modificar la información de usuarios existentes, incluyendo datos personales y asignación de roles.
+
+Código: eliminar_usuario
+Nombre: Eliminar Usuario
+Descripción: Permite eliminar usuarios del sistema.
+
+==========================================
+5. TIPOS DE ESPACIO
+==========================================
+
+Código: ver_tipos_espacio
+Nombre: Ver Tipos de Espacio
+Descripción: Permite visualizar la lista de tipos de espacio (aula, laboratorio, auditorio, etc.).
+
+Código: crear_tipo_espacio
+Nombre: Crear Tipo de Espacio
+Descripción: Permite crear nuevos tipos de espacio en el sistema.
+
+Código: editar_tipo_espacio
+Nombre: Editar Tipo de Espacio
+Descripción: Permite modificar la información de tipos de espacio existentes.
+
+Código: eliminar_tipo_espacio
+Nombre: Eliminar Tipo de Espacio
+Descripción: Permite eliminar tipos de espacio del sistema.
+
+==========================================
+6. EDIFICIOS
+==========================================
+
+Código: ver_edificios
+Nombre: Ver Edificios
+Descripción: Permite visualizar la lista de edificios del sistema.
+
+Código: crear_edificio
+Nombre: Crear Edificio
+Descripción: Permite registrar nuevos edificios en el sistema.
+
+Código: editar_edificio
+Nombre: Editar Edificio
+Descripción: Permite modificar la información de edificios existentes.
+
+Código: eliminar_edificio
+Nombre: Eliminar Edificio
+Descripción: Permite eliminar edificios del sistema.
+
+==========================================
+7. ESPACIOS
+==========================================
+
+Código: ver_espacios
+Nombre: Ver Espacios
+Descripción: Permite visualizar la lista de espacios disponibles en el sistema.
+
+Código: crear_espacio
+Nombre: Crear Espacio
+Descripción: Permite registrar nuevos espacios (aulas, laboratorios, etc.) en el sistema.
+
+Código: editar_espacio
+Nombre: Editar Espacio
+Descripción: Permite modificar la información de espacios existentes, incluyendo capacidad, características y estado.
+
+Código: eliminar_espacio
+Nombre: Eliminar Espacio
+Descripción: Permite eliminar espacios del sistema.
+
+==========================================
+8. HORARIOS DE ESPACIO
+==========================================
+
+Código: ver_horarios_espacio
+Nombre: Ver Horarios de Espacio
+Descripción: Permite visualizar los horarios de disponibilidad configurados para cada espacio.
+
+Código: crear_horario_espacio
+Nombre: Crear Horario de Espacio
+Descripción: Permite configurar nuevos horarios de disponibilidad para espacios específicos.
+
+Código: editar_horario_espacio
+Nombre: Editar Horario de Espacio
+Descripción: Permite modificar los horarios de disponibilidad de espacios existentes.
+
+Código: eliminar_horario_espacio
+Nombre: Eliminar Horario de Espacio
+Descripción: Permite eliminar horarios de disponibilidad de espacios.
+
+==========================================
+9. BLOQUEOS DE ESPACIO
+==========================================
+
+Código: ver_bloqueos_espacio
+Nombre: Ver Bloqueos de Espacio
+Descripción: Permite visualizar los bloqueos temporales o permanentes de espacios.
+
+Código: crear_bloqueo_espacio
+Nombre: Crear Bloqueo de Espacio
+Descripción: Permite crear bloqueos temporales o permanentes para espacios específicos.
+
+Código: editar_bloqueo_espacio
+Nombre: Editar Bloqueo de Espacio
+Descripción: Permite modificar la información de bloqueos de espacios existentes.
+
+Código: eliminar_bloqueo_espacio
+Nombre: Eliminar Bloqueo de Espacio
+Descripción: Permite eliminar bloqueos de espacios, liberando el espacio para reservas.
+
+==========================================
+10. ENCARGADOS DE ESPACIO
+==========================================
+
+Código: ver_encargados_espacio
+Nombre: Ver Encargados de Espacio
+Descripción: Permite visualizar la lista de usuarios asignados como encargados de espacios específicos.
+
+Código: asignar_encargado_espacio
+Nombre: Asignar Encargado de Espacio
+Descripción: Permite asignar usuarios como encargados de espacios específicos, otorgándoles permisos para gestionar reservas de esos espacios.
+
+Código: revocar_encargado_espacio
+Nombre: Revocar Encargado de Espacio
+Descripción: Permite revocar la asignación de encargados de espacios, eliminando sus permisos de gestión.
+
+==========================================
+11. ESTADOS DE RESERVA
+==========================================
+
+Código: ver_estados_reserva
+Nombre: Ver Estados de Reserva
+Descripción: Permite visualizar la lista de estados disponibles para las reservas (pendiente, confirmada, rechazada, cancelada, etc.).
+
+Código: crear_estado_reserva
+Nombre: Crear Estado de Reserva
+Descripción: Permite crear nuevos estados para las reservas del sistema.
+
+Código: editar_estado_reserva
+Nombre: Editar Estado de Reserva
+Descripción: Permite modificar la información de estados de reserva existentes, incluyendo nombre y color.
+
+Código: eliminar_estado_reserva
+Nombre: Eliminar Estado de Reserva
+Descripción: Permite eliminar estados de reserva del sistema.
+
+==========================================
+12. RESERVAS
+==========================================
+
+Código: ver_reservas
+Nombre: Ver Reservas
+Descripción: Permite visualizar la lista de reservas del sistema. Los usuarios ven solo sus reservas, los encargados ven las de sus espacios asignados, y los administradores ven todas.
+
+Código: crear_reserva
+Nombre: Crear Reserva
+Descripción: Permite crear nuevas solicitudes de reserva de espacios. Todos los usuarios autenticados pueden crear reservas para sí mismos.
+
+Código: ver_detalle_reserva
+Nombre: Ver Detalle de Reserva
+Descripción: Permite visualizar los detalles completos de una reserva específica.
+
+Código: aprobar_reserva
+Nombre: Aprobar Reserva
+Descripción: Permite aprobar solicitudes de reserva pendientes. Solo disponible para administradores y encargados del espacio correspondiente.
+
+Código: rechazar_reserva
+Nombre: Rechazar Reserva
+Descripción: Permite rechazar solicitudes de reserva pendientes, requiriendo un motivo de rechazo. Solo disponible para administradores y encargados del espacio correspondiente.
+
+Código: cancelar_reserva
+Nombre: Cancelar Reserva
+Descripción: Permite cancelar reservas que están en estado pendiente o confirmada. Los usuarios pueden cancelar sus propias reservas, y los administradores/encargados pueden cancelar cualquier reserva.
+
+==========================================
+NOTAS IMPORTANTES
+==========================================
+
+1. Los permisos deben ser registrados en el sistema en el orden que aparecen aquí.
+
+2. Los códigos de permisos son sensibles a mayúsculas/minúsculas y deben escribirse exactamente como se muestran.
+
+3. Algunos permisos tienen restricciones adicionales implementadas en el backend:
+   - Los usuarios solo ven sus propias reservas
+   - Los encargados ven reservas de sus espacios asignados
+   - Los administradores ven todas las reservas
+
+4. Los permisos de "ver" generalmente son necesarios para acceder a las vistas principales de cada módulo.
+
+5. Los permisos de creación, edición y eliminación suelen requerir también el permiso de "ver" correspondiente para una mejor experiencia de usuario.
+
+6. Se recomienda crear roles predefinidos como:
+   - Administrador: Todos los permisos
+   - Encargado: Permisos relacionados con reservas y espacios asignados
+   - Usuario: Permisos básicos para crear y ver sus propias reservas
+
+==========================================
+TOTAL DE PERMISOS: 48
+==========================================
+

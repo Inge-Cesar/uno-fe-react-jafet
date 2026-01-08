@@ -1,0 +1,151 @@
+/* Estilos para Gestión de Incidentes */
+.incidente-view {
+    padding: 2rem;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.incidente-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.incidente-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 0.5rem 0;
+}
+
+.incidente-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin: 0;
+    max-width: 600px;
+}
+
+/* Badges for status and severity */
+.badge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-severidad-BAJA {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.badge-severidad-MEDIA {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.badge-severidad-ALTA {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.badge-severidad-CRITICA {
+    background-color: #7f1d1d;
+    color: #fef2f2;
+}
+
+/* Modal form adjustments */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* Reserva Info Card */
+.reserva-info-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+    grid-column: 1 / -1;
+    /* Ocupa todo el ancho en el grid */
+}
+
+.reserva-info-card h4 {
+    margin-top: 0;
+    color: #475569;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 0.25rem;
+}
+
+.reserva-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #64748b;
+    font-size: 0.8rem;
+}
+
+.info-value {
+    color: #1e293b;
+}
+
+.search-input-group {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-end;
+}
+
+.search-input-group input {
+    flex-grow: 1;
+}
+
+.btn-search {
+    padding: 0.5rem 1rem;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    height: 38px;
+    /* Match typical input height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-search:hover {
+    background-color: #2563eb;
+}
+
+.btn-search:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.error-text {
+    color: #ef4444;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}

@@ -1,0 +1,104 @@
+/* ==========================================================================
+   Estilos Refinados para el Componente de Tabla
+   ========================================================================== */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  /* Permite scroll horizontal en pantallas pequeñas */
+  background-color: var(--background-surface);
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  text-align: left;
+  color: var(--text-primary);
+}
+
+.table th,
+.table td {
+  padding: 1rem 1.25rem;
+  /* Ajuste de padding para mejor espaciado */
+  transition: background-color 0.2s ease;
+  vertical-align: middle;
+  /* Alinea el contenido verticalmente */
+}
+
+.table thead th {
+  background-color: var(--color-primary-variant);
+  /* Fondo azulado más sólido */
+  /* La cabecera ahora tiene un borde inferior más pronunciado */
+  border-bottom: 2px solid var(--border-color);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--background-surface);
+  /* Color de texto blanco para mejor contraste */
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--border-color);
+  /* Líneas de separación sutiles */
+}
+
+.table tbody tr:last-of-type {
+  border-bottom: none;
+  /* Elimina la última línea para un look más limpio */
+}
+
+.table tbody tr:hover td {
+  background-color: var(--background-body);
+  /* El hover ahora resalta toda la fila */
+}
+
+.no-data-cell {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+/* Pagination Controls */
+.pagination-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem;
+  gap: 1rem;
+  background-color: var(--background-surface);
+  border-top: 1px solid var(--border-color);
+}
+
+.pagination-info {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.pagination-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--background-surface);
+  color: var(--text-primary);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background-color: var(--color-primary-variant);
+  color: white;
+  border-color: var(--color-primary-variant);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: var(--background-body);
+}

@@ -1,0 +1,141 @@
+/* ==========================================================================
+   1. TEMA CLARO (POR DEFECTO)
+   ========================================================================== */
+:root {
+  /* Paleta de Colores Principal */
+  --color-primary: #1e3c72;
+  /* Azul oscuro principal, para fondos y elementos destacados */
+  --color-primary-variant: #2a5298;
+  /* Azul secundario, para interacciones y gradientes */
+
+  /* Colores de Acento y Estado */
+  --color-accent: #fca311;
+  /* Naranja/ámbar para llamadas a la acción (opcional, buen contraste) */
+  --color-success: #2a9d8f;
+  /* Verde para mensajes de éxito */
+  --color-error: #e76f51;
+  /* Rojo/naranja para errores */
+  --color-error-light: rgba(231, 111, 81, 0.1);
+  /* Para fondos de hover en botones de peligro */
+  --color-warning: #e9c46a;
+  /* Amarillo para advertencias */
+
+  /* Colores de Texto */
+  --text-primary: #14213d;
+  /* Gris muy oscuro, casi negro, para texto principal */
+  --text-secondary: #6c757d;
+  /* Gris medio para texto secundario y placeholders */
+  --text-on-primary: #ffffff;
+  /* Blanco para texto sobre fondos oscuros/azules */
+
+  /* Colores de Fondo y Superficies */
+  --background-body: #f8f9fa;
+  /* Un gris muy claro para el fondo general de la app */
+  --background-surface: #ffffff;
+  /* Blanco para tarjetas, modales y otras superficies */
+
+  /* Bordes y Divisores */
+  --border-color: #dee2e6;
+  /* Gris claro para bordes sutiles */
+  --border-color-input: #ced4da;
+  /* Un poco más oscuro para inputs */
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* ==========================================================================
+   2. TEMA OSCURO (SE ACTIVA CON LA CLASE .dark-theme EN <html>)
+   ========================================================================== */
+:root.dark-theme {
+  /* Paleta de Colores Principal (se mantiene consistente) */
+  --color-primary: #1e3c72;
+  --color-primary-variant: #2a5298;
+  --color-accent: #fca311;
+  --color-success: #2a9d8f;
+  --color-error: #e76f51;
+  --color-error-light: rgba(231, 111, 81, 0.15);
+  --color-warning: #e9c46a;
+
+  /* Colores de Texto para Tema Oscuro */
+  --text-primary: #e9ecef;
+  /* Blanco/gris muy claro para texto principal */
+  --text-secondary: #adb5bd;
+  /* Gris más claro para texto secundario */
+  --text-on-primary: #ffffff;
+
+  /* Colores de Fondo para Tema Oscuro */
+  --background-body: #121212;
+  /* Negro suave para el fondo general */
+  --background-surface: #1e1e1e;
+  /* Gris oscuro para tarjetas y superficies */
+
+  /* Bordes y Divisores para Tema Oscuro */
+  --border-color: #343a40;
+  /* Bordes más oscuros y sutiles */
+  --border-color-input: #495057;
+}
+
+/* ==========================================================================
+   3. RESET BÁSICO Y ESTILOS GLOBALES
+   ========================================================================== */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-body);
+  color: var(--text-primary);
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+/* Estilos adicionales para una mejor experiencia */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: var(--color-primary-variant);
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   4. LAYOUT DEL DASHBOARD
+   ========================================================================== */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.dashboard-main-content {
+  flex: 1;
+  margin-left: 260px;
+  /* Ancho del sidebar */
+  background-color: var(--background-body);
+  min-height: 100vh;
+  width: calc(100% - 260px);
+}
+
+@media (max-width: 768px) {
+  .dashboard-main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  /* Nota: En móvil, el sidebar debería comportarse diferente (ej. hidden por defecto),
+     pero por ahora aseguramos que el contenido no se rompa si el sidebar cambia. */
+}

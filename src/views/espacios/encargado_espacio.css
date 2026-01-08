@@ -1,0 +1,113 @@
+/* Estilos para la vista de Gestión de Encargados de Espacio */
+
+.encargados-view {
+    padding: 2rem;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .encargados-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .encargados-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 0.5rem 0;
+  }
+  
+  .encargados-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin: 0;
+    max-width: 600px;
+  }
+  
+  /* Reutilización de estilos de modales y botones de otros módulos */
+  
+  .modal-content {
+    max-width: 500px; /* Ancho ajustado para este formulario simple */
+  }
+  
+  .modal-body .form-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Una sola columna para este formulario */
+    gap: 1.5rem;
+  }
+  
+  .modal-body .form-group.full-width {
+    grid-column: 1 / -1;
+  }
+  
+  /* Estilos generales (reutilizados de otros archivos .css para consistencia) */
+  .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+  }
+  
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  
+  .btn-primary {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--color-accent-light);
+  }
+  
+  .btn-secondary {
+    background-color: var(--background-body);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+  }
+  
+  .btn-secondary:hover {
+    background-color: var(--background-surface);
+    color: var(--text-primary);
+    border-color: var(--border-color-input);
+  }
+  
+  .loading-message,
+  .error-message {
+    text-align: center;
+    padding: 4rem;
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+  }
+  
+  .error-message {
+    color: var(--color-error);
+  }
+  
+  .action-buttons {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .btn-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  

@@ -1,0 +1,66 @@
+/* Estilos para la vista de Gestión de Estados de Incidente */
+/* Adaptado de estado_reserva.css para consistencia visual */
+
+.estado-incidente-view {
+    padding: 2rem;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.estado-incidente-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.estado-incidente-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 0.5rem 0;
+}
+
+.estado-incidente-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin: 0;
+    max-width: 600px;
+}
+
+/* Color cell in table */
+.color-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.color-swatch {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+}
+
+/* Modal Form Styles */
+.color-input-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.color-input-group input[type="color"] {
+    padding: 0;
+    border: none;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+
+.color-input-group input[type="text"] {
+    flex-grow: 1;
+}
+
+/* Ensure form layout helpers are available if not global */
+/* Assuming .form-grid and .form-group.full-width are used in the TSX structure similar to reference */

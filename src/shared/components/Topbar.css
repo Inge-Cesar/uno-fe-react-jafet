@@ -1,0 +1,81 @@
+/* Estilos para la barra de navegación superior (TopBar) */
+
+.top-bar {
+  background-color: var(--color-primary);
+  border-bottom: 1px solid var(--color-primary-variant);
+  box-shadow: var(--shadow-sm);
+  height: 80px; /* Altura estándar */
+  padding: 0 2rem; /* 32px */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1400px; /* O el ancho máximo de tu layout */
+  margin: 0 auto;
+}
+
+.top-bar-title {
+  font-size: 1.25rem; /* 20px */
+  font-weight: 600;
+  color: var(--text-on-primary); /* Texto blanco */
+  margin: 0;
+}
+
+.top-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* 12px */
+  cursor: pointer;
+  padding: 0.3rem 0.5rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.user-profile:hover {
+  background-color: var(--color-primary-variant);
+}
+
+.user-profile-name {
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85); /* Blanco con ligera transparencia */
+}
+
+.user-profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--color-primary-variant);
+}
+
+.theme-toggle-button {
+  background: transparent;
+  border: none;
+  color: var(--text-on-primary);
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.theme-toggle-button:hover {
+  background-color: var(--color-primary-variant);
+}
